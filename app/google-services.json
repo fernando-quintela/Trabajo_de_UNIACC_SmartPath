@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1061734136046",
+    "project_id": "uniacc-smartpath",
+    "storage_bucket": "uniacc-smartpath.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061734136046:android:36702b495e65aba0079bff",
+        "android_client_info": {
+          "package_name": "com.example.uniaccsmartpath"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhJm_9SXq_6oXRI6WqBQ_kRvoltprgs1s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
